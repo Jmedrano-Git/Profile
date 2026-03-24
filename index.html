@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Julio Medrano – Dev Profile</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <style>
+    :root {
+      --accent: #00e5a0;
+      --dark:   #0d0f14;
+      --card:   #161a22;
+      --muted:  #6c7a8d;
+    }
+    body { background: var(--dark); color: #e8ecf2; font-family: 'DM Sans', sans-serif; font-size: 1rem; }
+
+    .blob { position: fixed; border-radius: 50%; filter: blur(100px); opacity: .18; pointer-events: none; z-index: 0; }
+    .blob-1 { width: 500px; height: 500px; background: var(--accent); top: -150px; right: -120px; }
+    .blob-2 { width: 400px; height: 400px; background: #3b5bff; bottom: -100px; left: -100px; }
+
+    main { position: relative; z-index: 1; }
+
+    .avatar {
+      width: 90px; height: 90px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), #3b5bff);
+      font-family: 'Space Mono', monospace; font-size: 1.5rem;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-weight: 700; position: relative;
+    }
+    .status-dot {
+      width: 15px; height: 15px; background: var(--accent);
+      border-radius: 50%; border: 2px solid var(--dark);
+      position: absolute; bottom: 4px; right: 4px;
+    }
+
+    .section-label {
+      font-family: 'Space Mono', monospace; font-size: .75rem;
+      letter-spacing: .15em; text-transform: uppercase; color: var(--accent);
+      margin-bottom: 1.1rem;
+    }
+
+    .skill-tag {
+      display: inline-flex; align-items: center; gap: .4rem;
+      padding: .4rem 1rem;
+      border: 1px solid rgba(255,255,255,.12); border-radius: 50px;
+      font-size: .88rem; color: #c8d0dc;
+      background: rgba(255,255,255,.04);
+      transition: border-color .2s, color .2s;
+    }
+    .skill-tag i { font-size: 1.1rem; }
+    .skill-tag:hover { border-color: var(--accent); color: var(--accent); }
+
+    .exp-card {
+      background: var(--card); border: 1px solid rgba(255,255,255,.07);
+      border-radius: 14px; padding: 1.4rem 1.6rem;
+    }
+    .exp-dot {
+      width: 10px; height: 10px; min-width: 10px; background: var(--accent);
+      border-radius: 50%; margin-top: 6px;
+    }
+    .exp-year { font-size: .82rem; color: var(--muted); font-family: 'Space Mono', monospace; }
+
+    .project-card {
+      background: var(--card); border: 1px solid rgba(255,255,255,.07);
+      border-radius: 14px; padding: 1.5rem;
+      transition: border-color .2s, transform .2s; color: #e8ecf2;
+    }
+    .project-card:hover { border-color: var(--accent); transform: translateY(-3px); }
+    .project-icon { font-size: 1.8rem; margin-bottom: .7rem; }
+    .project-title { font-weight: 600; font-size: 1rem; margin-bottom: .4rem; }
+    .project-desc { font-size: .88rem; color: var(--muted); margin: 0; }
+
+    .contact-btn {
+      display: inline-flex; align-items: center; gap: .55rem;
+      padding: .65rem 1.4rem; border-radius: 50px;
+      border: 1px solid rgba(255,255,255,.15);
+      color: #e8ecf2; text-decoration: none; font-size: .95rem;
+      background: rgba(255,255,255,.04);
+      transition: background .2s, border-color .2s, color .2s;
+    }
+    .contact-btn i { font-size: 1.15rem; }
+    .contact-btn:hover { background: var(--accent); border-color: var(--accent); color: #0d0f14; }
+
+    hr { border-color: rgba(255,255,255,.07); }
+  </style>
+</head>
+<body>
+
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+
+<main class="container py-5" style="max-width:800px">
+
+  <!-- Hero -->
+  <div class="d-flex gap-4 align-items-start mb-5">
+    <div class="position-relative flex-shrink-0">
+      <div class="avatar">JM</div>
+      <span class="status-dot"></span>
+    </div>
+    <div>
+      <h1 class="fw-bold mb-1" style="font-family:'Space Mono',monospace;font-size:1.9rem">Julio Cesar Medrano</h1>
+      <p class="mb-2" style="color:var(--accent);font-size:1.05rem">Desarrollador de aplicaciones Web · Node.js &amp; React</p>
+      <p class="mb-0" style="color:var(--muted);font-size:.97rem;line-height:1.7">
+        Me gusta desarrollar aplicaciones web modernas, averiguar y galardonado del autoaprendizaje.
+        Por ahora trabajando en full stack con Node y móviles con Swift y Flutter.
+      </p>
+    </div>
+  </div>
+
+  <hr class="mb-5">
+
+  <!-- Experiencia -->
+  <div class="mb-5">
+    <div class="section-label">Experiencia &amp; Formación</div>
+    <div class="exp-card d-flex flex-column gap-4">
+
+      <div class="d-flex gap-3">
+        <div class="exp-dot"></div>
+        <div>
+          <div class="fw-semibold" style="font-size:1rem">Estudiante de Diseño y Desarrollo de Software</div>
+          <div class="exp-year mb-1">TECSUP · 2024 – Actualidad</div>
+          <p class="mb-0" style="color:var(--muted);font-size:.92rem">Formación técnica en desarrollo web, bases de datos y aplicaciones móviles.</p>
+        </div>
+      </div>
+
+      <div class="d-flex gap-3">
+        <div class="exp-dot"></div>
+        <div>
+          <div class="fw-semibold" style="font-size:1rem">Proyecto Web – El Rincón Tecnológico</div>
+          <div class="exp-year mb-1">Proyecto académico · 2025</div>
+          <p class="mb-0" style="color:var(--muted);font-size:.92rem">Sistema de alquiler de dispositivos con Laravel 12, autenticación y panel admin.</p>
+        </div>
+      </div>
+
+      <!-- Experiencia -->
+      <div class="d-flex gap-3">
+        <div class="exp-dot"></div>
+        <div>
+          <div class="fw-semibold" style="font-size:1rem">Análisis de datos</div>
+          <div class="exp-year mb-1">TRANSPORTES Y SERVICIOS RAFAEL S.A.C · 2025</div>
+          <p class="mb-0" style="color:var(--muted);font-size:.92rem">Trabajo de prácticante en analizar datos de camiones, geocalización recopilar información y editarla con oracle.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="mb-5">
+
+  <!-- Tecnologías -->
+  <div class="mb-5">
+    <div class="section-label">Tecnologías</div>
+    <div class="d-flex flex-wrap gap-2">
+      <span class="skill-tag"><i class="devicon-nodejs-plain colored"></i> Node.js</span>
+      <span class="skill-tag"><i class="devicon-express-original"></i> Express</span>
+      <span class="skill-tag"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+      <span class="skill-tag"><i class="devicon-kotlin-plain colored"></i> Kotlin</span>
+      <span class="skill-tag"><i class="devicon-html5-plain colored"></i> HTML / CSS</span>
+      <span class="skill-tag"><i class="devicon-django-plain"></i> Django</span>
+      <span class="skill-tag"><i class="devicon-git-plain colored"></i> Git &amp; GitHub</span>
+      <span class="skill-tag"><i class="devicon-react-original colored"></i> React</span>
+      <span class="skill-tag"><i class="devicon-laravel-plain colored"></i> Laravel</span>
+      <span class="skill-tag"><i class="devicon-swift-plain colored"></i> Swift</span>
+      <span class="skill-tag"><i class="devicon-flutter-plain colored"></i> Flutter</span>
+    </div>
+  </div>
+
+  <hr class="mb-5">
+
+  <!-- Proyectos -->
+  <div class="mb-5">
+    <div class="section-label">Proyectos</div>
+    <div class="row g-3">
+      <div class="col-sm-4">
+        <a href="https://github.com/Jmedrano-Git/PokeApp.git" target="_blank" class="text-decoration-none">
+          <div class="project-card h-100">
+            <div class="project-icon">🎯</div>
+            <div class="project-title">PokeApp</div>
+            <p class="project-desc">Aplicación de lista de Pokémon en React + Vite, alimentada por la PokéAPI.</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-4">
+        <a href="https://github.com/Jmedrano-Git/Projecto-Dai.git" target="_blank" class="text-decoration-none">
+          <div class="project-card h-100">
+            <div class="project-icon">🌐</div>
+            <div class="project-title">El Rincón Tecnológico</div>
+            <p class="project-desc">Sistema de alquiler de laptops y celulares con Laravel 12.</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-4">
+        <a href="https://github.com/Jmedrano-Git/Cajero_Virtual_Kotlin.git" target="_blank" class="text-decoration-none">
+          <div class="project-card h-100">
+            <div class="project-icon">⚡</div>
+            <div class="project-title">Cajero Kotlin</div>
+            <p class="project-desc">Cajero automático básico desarrollado en Kotlin para Android.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <hr class="mb-5">
+
+  <!-- Contacto -->
+  <div class="mb-2">
+    <div class="section-label">Contacto</div>
+    <div class="d-flex flex-wrap gap-3">
+      <a href="mailto:julio.medrano@tecsup.edu.pe" class="contact-btn">
+        <i class="bi bi-envelope-fill"></i> julio.medrano@tecsup.edu.pe
+      </a>
+      <a href="https://github.com/Jmedrano-Git" target="_blank" class="contact-btn">
+        <i class="bi bi-github"></i> GitHub
+      </a>
+    </div>
+  </div>
+
+</main>
+</body>
+</html>
